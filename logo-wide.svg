@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 704 180" width="704" height="180" role="img" aria-label="scrobbler">
+  <!-- Icon (512x512 scaled to 148x148 at x=16, y=16) -->
+  <g transform="translate(16, 16) scale(0.2890625)">
+    <rect x="16" y="16" width="480" height="480" rx="116" fill="#2b4560" />
+    <g fill="none" stroke="#d8e8f8" stroke-width="48" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 180,152 L 180,388" />
+      <path d="M 180,258 C 180,328 234,336 270,322 C 306,308 322,276 322,232 L 322,152" />
+      <path d="M 322,238 L 322,288 C 322,316 338,328 358,322" />
+    </g>
+  </g>
+
+  <!-- Custom Last.fm-inspired rounded geometric wordmark: scrobbler -->
+  <g fill="none" stroke="#2b4560" stroke-width="14.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- s -->
+    <path d="M 232,76 C 224,68 202,67 198,81 C 194,95 234,94 234,110 C 234,124 208,127 196,118" />
+    <!-- c -->
+    <path d="M 290,77 C 280,66 254,69 252,96 C 250,123 280,126 290,115" />
+    <!-- r -->
+    <path d="M 310,69 L 310,123 M 310,88 C 314,74 324,69 336,70" />
+    <!-- o -->
+    <circle cx="378" cy="96" r="27" />
+    <!-- b -->
+    <path d="M 424,39 L 424,123" />
+    <circle cx="450" cy="96" r="26" />
+    <!-- b -->
+    <path d="M 494,39 L 494,123" />
+    <circle cx="520" cy="96" r="26" />
+    <!-- l -->
+    <path d="M 564,39 L 564,123" />
+    <!-- e -->
+    <path d="M 584,96 L 636,96 C 636,74 618,68 604,70 C 588,73 582,88 584,104 C 587,122 614,128 632,117" />
+    <!-- r -->
+    <path d="M 656,69 L 656,123 M 656,88 C 660,74 670,69 682,70" />
+  </g>
+</svg>
