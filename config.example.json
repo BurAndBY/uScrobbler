@@ -1,0 +1,20 @@
+{
+  "poll_ms": 500,
+  "dry_run": true,
+  "ca_path": "/data/quasar/scrobbler/cacert.pem",
+
+  "log_path": "/data/quasar/daemons_logs/maind.log",
+  "yandex_token": "",
+
+  "lastfm_api_key": "",
+  "lastfm_api_secret": "",
+  "lastfm_session_key": "",
+  "lastfm_base_url": "https://ws.audioscrobbler.com/2.0/",
+
+  "listenbrainz_token": "",
+  "listenbrainz_base_url": "https://api.listenbrainz.org",
+
+  "tealfm_pds": "https://bsky.social",
+  "tealfm_handle": "",
+  "tealfm_app_password": ""
+}
