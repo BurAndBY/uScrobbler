@@ -1,0 +1,17 @@
+# Local secrets / user config
+config.json
+
+# Build outputs and nob bootstrap binaries
+build/
+nob
+nob.exe
+nob.old 
+nob.exe.old
+*.o
+*.obj
+*.pdb
+*.ilk
+*.exe
+
+# Large local cross-compilation sysroots & vendor shared libraries
+toolchains/
